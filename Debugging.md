@@ -1,3 +1,3 @@
 ## FPS
 
-## Command Line Interface
+## Debug Console(CLI)
