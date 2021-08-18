@@ -1,1 +1,5 @@
-# Variables
+## Variables
+### Int 
+### Float
+### String
+### Color 
