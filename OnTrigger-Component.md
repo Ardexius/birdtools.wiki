@@ -1,0 +1,1 @@
+OnTrigger/2D component has UnityEvent onEnter, onStay, onExit
